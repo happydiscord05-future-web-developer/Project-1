@@ -1,0 +1,45 @@
+#divbox {
+    
+display: flex;
+    
+}
+img {
+    height: 130px;
+    width: 130px;
+    border-radius: 66px;
+}
+
+#h2 {
+ margin-top: 50px;  
+ color: blue;
+font-size: 11px;
+    
+}
+
+#button {
+   border-radius: 10px; 
+   border-color: darkred;
+   margin-left: 9px;
+   width: 230px;
+   height: 40px;
+    background-color: blue;
+}
+label {
+    color: red;
+    background-color: lightpink;
+    border-radius: 5px;
+    border: solid;
+}
+input {
+    border-radius: 10px;
+    height: 39px;
+    width: 250px;
+}
+fieldset {
+    width: 90%;
+    max-width: 400px;
+    min-height: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
